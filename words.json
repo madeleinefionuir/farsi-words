@@ -1,0 +1,902 @@
+[
+ {
+  "fa": "سلام",
+  "tr": "salām",
+  "en": "hello",
+  "level": 1
+ },
+ {
+  "fa": "آب",
+  "tr": "āb",
+  "en": "water",
+  "level": 1
+ },
+ {
+  "fa": "نان",
+  "tr": "nān",
+  "en": "bread",
+  "level": 1
+ },
+ {
+  "fa": "شیر",
+  "tr": "shir",
+  "en": "milk",
+  "level": 1
+ },
+ {
+  "fa": "چای",
+  "tr": "chāy",
+  "en": "tea",
+  "level": 1
+ },
+ {
+  "fa": "قهوه",
+  "tr": "ghahve",
+  "en": "coffee",
+  "level": 1
+ },
+ {
+  "fa": "غذا",
+  "tr": "ghazā",
+  "en": "food",
+  "level": 1
+ },
+ {
+  "fa": "سیب",
+  "tr": "sib",
+  "en": "apple",
+  "level": 1
+ },
+ {
+  "fa": "موز",
+  "tr": "moz",
+  "en": "banana",
+  "level": 1
+ },
+ {
+  "fa": "پرتقال",
+  "tr": "porteghāl",
+  "en": "orange",
+  "level": 1
+ },
+ {
+  "fa": "انگور",
+  "tr": "angur",
+  "en": "grapes",
+  "level": 1
+ },
+ {
+  "fa": "گوشت",
+  "tr": "gusht",
+  "en": "meat",
+  "level": 1
+ },
+ {
+  "fa": "مرغ",
+  "tr": "morgh",
+  "en": "chicken",
+  "level": 1
+ },
+ {
+  "fa": "ماهی",
+  "tr": "māhi",
+  "en": "fish",
+  "level": 1
+ },
+ {
+  "fa": "برنج",
+  "tr": "berenj",
+  "en": "rice",
+  "level": 1
+ },
+ {
+  "fa": "نمک",
+  "tr": "namak",
+  "en": "salt",
+  "level": 1
+ },
+ {
+  "fa": "شکر",
+  "tr": "shekar",
+  "en": "sugar",
+  "level": 1
+ },
+ {
+  "fa": "تخم",
+  "tr": "tokhm",
+  "en": "egg",
+  "level": 1
+ },
+ {
+  "fa": "پنیر",
+  "tr": "panir",
+  "en": "cheese",
+  "level": 1
+ },
+ {
+  "fa": "عسل",
+  "tr": "asal",
+  "en": "honey",
+  "level": 1
+ },
+ {
+  "fa": "خانه",
+  "tr": "khāne",
+  "en": "house",
+  "level": 1
+ },
+ {
+  "fa": "در",
+  "tr": "dar",
+  "en": "door",
+  "level": 1
+ },
+ {
+  "fa": "پنجره",
+  "tr": "panjare",
+  "en": "window",
+  "level": 1
+ },
+ {
+  "fa": "میز",
+  "tr": "miz",
+  "en": "table",
+  "level": 1
+ },
+ {
+  "fa": "صندلی",
+  "tr": "sandali",
+  "en": "chair",
+  "level": 1
+ },
+ {
+  "fa": "تخت",
+  "tr": "takht",
+  "en": "bed",
+  "level": 1
+ },
+ {
+  "fa": "کتاب",
+  "tr": "ketāb",
+  "en": "book",
+  "level": 1
+ },
+ {
+  "fa": "مداد",
+  "tr": "medād",
+  "en": "pencil",
+  "level": 1
+ },
+ {
+  "fa": "قلم",
+  "tr": "ghalam",
+  "en": "pen",
+  "level": 1
+ },
+ {
+  "fa": "مدرسه",
+  "tr": "madrese",
+  "en": "school",
+  "level": 1
+ },
+ {
+  "fa": "مادر",
+  "tr": "mādar",
+  "en": "mother",
+  "level": 1
+ },
+ {
+  "fa": "پدر",
+  "tr": "pedar",
+  "en": "father",
+  "level": 1
+ },
+ {
+  "fa": "برادر",
+  "tr": "barādar",
+  "en": "brother",
+  "level": 1
+ },
+ {
+  "fa": "خواهر",
+  "tr": "khāhar",
+  "en": "sister",
+  "level": 1
+ },
+ {
+  "fa": "پسر",
+  "tr": "pesar",
+  "en": "boy",
+  "level": 1
+ },
+ {
+  "fa": "دختر",
+  "tr": "dokhtar",
+  "en": "girl",
+  "level": 1
+ },
+ {
+  "fa": "دوست",
+  "tr": "dust",
+  "en": "friend",
+  "level": 1
+ },
+ {
+  "fa": "بچه",
+  "tr": "bache",
+  "en": "child",
+  "level": 1
+ },
+ {
+  "fa": "مرد",
+  "tr": "mard",
+  "en": "man",
+  "level": 1
+ },
+ {
+  "fa": "زن",
+  "tr": "zan",
+  "en": "woman",
+  "level": 1
+ },
+ {
+  "fa": "سگ",
+  "tr": "sag",
+  "en": "dog",
+  "level": 1
+ },
+ {
+  "fa": "گربه",
+  "tr": "gorbe",
+  "en": "cat",
+  "level": 1
+ },
+ {
+  "fa": "اسب",
+  "tr": "asb",
+  "en": "horse",
+  "level": 1
+ },
+ {
+  "fa": "پرنده",
+  "tr": "parande",
+  "en": "bird",
+  "level": 1
+ },
+ {
+  "fa": "گاو",
+  "tr": "gāv",
+  "en": "cow",
+  "level": 1
+ },
+ {
+  "fa": "موش",
+  "tr": "mush",
+  "en": "mouse",
+  "level": 1
+ },
+ {
+  "fa": "خورشید",
+  "tr": "khorshid",
+  "en": "sun",
+  "level": 1
+ },
+ {
+  "fa": "ماه",
+  "tr": "māh",
+  "en": "moon",
+  "level": 1
+ },
+ {
+  "fa": "ستاره",
+  "tr": "setāre",
+  "en": "star",
+  "level": 1
+ },
+ {
+  "fa": "آسمان",
+  "tr": "āsemān",
+  "en": "sky",
+  "level": 1
+ },
+ {
+  "fa": "زمین",
+  "tr": "zamin",
+  "en": "earth",
+  "level": 2
+ },
+ {
+  "fa": "دریا",
+  "tr": "daryā",
+  "en": "sea",
+  "level": 2
+ },
+ {
+  "fa": "کوه",
+  "tr": "kuh",
+  "en": "mountain",
+  "level": 2
+ },
+ {
+  "fa": "رود",
+  "tr": "rud",
+  "en": "river",
+  "level": 2
+ },
+ {
+  "fa": "باران",
+  "tr": "bārān",
+  "en": "rain",
+  "level": 2
+ },
+ {
+  "fa": "برف",
+  "tr": "barf",
+  "en": "snow",
+  "level": 2
+ },
+ {
+  "fa": "باد",
+  "tr": "bād",
+  "en": "wind",
+  "level": 2
+ },
+ {
+  "fa": "آتش",
+  "tr": "ātash",
+  "en": "fire",
+  "level": 2
+ },
+ {
+  "fa": "گل",
+  "tr": "gol",
+  "en": "flower",
+  "level": 2
+ },
+ {
+  "fa": "درخت",
+  "tr": "derakht",
+  "en": "tree",
+  "level": 2
+ },
+ {
+  "fa": "قرمز",
+  "tr": "ghermez",
+  "en": "red",
+  "level": 2
+ },
+ {
+  "fa": "آبی",
+  "tr": "ābi",
+  "en": "blue",
+  "level": 2
+ },
+ {
+  "fa": "سبز",
+  "tr": "sabz",
+  "en": "green",
+  "level": 2
+ },
+ {
+  "fa": "زرد",
+  "tr": "zard",
+  "en": "yellow",
+  "level": 2
+ },
+ {
+  "fa": "سفید",
+  "tr": "sefid",
+  "en": "white",
+  "level": 2
+ },
+ {
+  "fa": "سیاه",
+  "tr": "siyāh",
+  "en": "black",
+  "level": 2
+ },
+ {
+  "fa": "بزرگ",
+  "tr": "bozorg",
+  "en": "big",
+  "level": 2
+ },
+ {
+  "fa": "کوچک",
+  "tr": "kuchak",
+  "en": "small",
+  "level": 2
+ },
+ {
+  "fa": "خوب",
+  "tr": "khub",
+  "en": "good",
+  "level": 2
+ },
+ {
+  "fa": "بد",
+  "tr": "bad",
+  "en": "bad",
+  "level": 2
+ },
+ {
+  "fa": "گرم",
+  "tr": "garm",
+  "en": "hot",
+  "level": 2
+ },
+ {
+  "fa": "سرد",
+  "tr": "sard",
+  "en": "cold",
+  "level": 2
+ },
+ {
+  "fa": "نو",
+  "tr": "now",
+  "en": "new",
+  "level": 2
+ },
+ {
+  "fa": "دور",
+  "tr": "dur",
+  "en": "far",
+  "level": 2
+ },
+ {
+  "fa": "نزدیک",
+  "tr": "nazdik",
+  "en": "near",
+  "level": 2
+ },
+ {
+  "fa": "زیبا",
+  "tr": "zibā",
+  "en": "beautiful",
+  "level": 2
+ },
+ {
+  "fa": "سریع",
+  "tr": "sari'",
+  "en": "fast",
+  "level": 2
+ },
+ {
+  "fa": "یک",
+  "tr": "yek",
+  "en": "one",
+  "level": 2
+ },
+ {
+  "fa": "دو",
+  "tr": "do",
+  "en": "two",
+  "level": 2
+ },
+ {
+  "fa": "سه",
+  "tr": "se",
+  "en": "three",
+  "level": 2
+ },
+ {
+  "fa": "چهار",
+  "tr": "chahār",
+  "en": "four",
+  "level": 2
+ },
+ {
+  "fa": "پنج",
+  "tr": "panj",
+  "en": "five",
+  "level": 2
+ },
+ {
+  "fa": "شش",
+  "tr": "shesh",
+  "en": "six",
+  "level": 2
+ },
+ {
+  "fa": "هفت",
+  "tr": "haft",
+  "en": "seven",
+  "level": 2
+ },
+ {
+  "fa": "هشت",
+  "tr": "hasht",
+  "en": "eight",
+  "level": 2
+ },
+ {
+  "fa": "ده",
+  "tr": "dah",
+  "en": "ten",
+  "level": 2
+ },
+ {
+  "fa": "روز",
+  "tr": "ruz",
+  "en": "day",
+  "level": 2
+ },
+ {
+  "fa": "شب",
+  "tr": "shab",
+  "en": "night",
+  "level": 2
+ },
+ {
+  "fa": "صبح",
+  "tr": "sobh",
+  "en": "morning",
+  "level": 2
+ },
+ {
+  "fa": "امروز",
+  "tr": "emruz",
+  "en": "today",
+  "level": 2
+ },
+ {
+  "fa": "فردا",
+  "tr": "fardā",
+  "en": "tomorrow",
+  "level": 2
+ },
+ {
+  "fa": "دیروز",
+  "tr": "dirooz",
+  "en": "yesterday",
+  "level": 2
+ },
+ {
+  "fa": "سال",
+  "tr": "sāl",
+  "en": "year",
+  "level": 2
+ },
+ {
+  "fa": "دست",
+  "tr": "dast",
+  "en": "hand",
+  "level": 2
+ },
+ {
+  "fa": "چشم",
+  "tr": "chashm",
+  "en": "eye",
+  "level": 2
+ },
+ {
+  "fa": "سر",
+  "tr": "sar",
+  "en": "head",
+  "level": 2
+ },
+ {
+  "fa": "دل",
+  "tr": "del",
+  "en": "heart",
+  "level": 2
+ },
+ {
+  "fa": "پا",
+  "tr": "pā",
+  "en": "foot",
+  "level": 2
+ },
+ {
+  "fa": "دهان",
+  "tr": "dahān",
+  "en": "mouth",
+  "level": 2
+ },
+ {
+  "fa": "بله",
+  "tr": "bale",
+  "en": "yes",
+  "level": 2
+ },
+ {
+  "fa": "نه",
+  "tr": "na",
+  "en": "no",
+  "level": 3
+ },
+ {
+  "fa": "شهر",
+  "tr": "shahr",
+  "en": "city",
+  "level": 3
+ },
+ {
+  "fa": "صبحانه",
+  "tr": "sobhāne",
+  "en": "breakfast",
+  "level": 3
+ },
+ {
+  "fa": "ناهار",
+  "tr": "nāhār",
+  "en": "lunch",
+  "level": 3
+ },
+ {
+  "fa": "شام",
+  "tr": "shām",
+  "en": "dinner",
+  "level": 3
+ },
+ {
+  "fa": "میوه",
+  "tr": "mive",
+  "en": "fruit",
+  "level": 3
+ },
+ {
+  "fa": "سبزی",
+  "tr": "sabzi",
+  "en": "vegetables",
+  "level": 3
+ },
+ {
+  "fa": "لیمو",
+  "tr": "limu",
+  "en": "lemon",
+  "level": 3
+ },
+ {
+  "fa": "هندوانه",
+  "tr": "hendevāne",
+  "en": "watermelon",
+  "level": 3
+ },
+ {
+  "fa": "گیلاس",
+  "tr": "gilās",
+  "en": "cherry",
+  "level": 3
+ },
+ {
+  "fa": "ماست",
+  "tr": "māst",
+  "en": "yogurt",
+  "level": 3
+ },
+ {
+  "fa": "کره",
+  "tr": "kare",
+  "en": "butter",
+  "level": 3
+ },
+ {
+  "fa": "روغن",
+  "tr": "roghan",
+  "en": "oil",
+  "level": 3
+ },
+ {
+  "fa": "چاقو",
+  "tr": "chāghu",
+  "en": "knife",
+  "level": 3
+ },
+ {
+  "fa": "قاشق",
+  "tr": "ghāshogh",
+  "en": "spoon",
+  "level": 3
+ },
+ {
+  "fa": "چنگال",
+  "tr": "changāl",
+  "en": "fork",
+  "level": 3
+ },
+ {
+  "fa": "بشقاب",
+  "tr": "boshghāb",
+  "en": "plate",
+  "level": 3
+ },
+ {
+  "fa": "لیوان",
+  "tr": "livān",
+  "en": "glass",
+  "level": 3
+ },
+ {
+  "fa": "کلید",
+  "tr": "kelid",
+  "en": "key",
+  "level": 3
+ },
+ {
+  "fa": "ساعت",
+  "tr": "sā'at",
+  "en": "clock",
+  "level": 3
+ },
+ {
+  "fa": "تلفن",
+  "tr": "telefon",
+  "en": "phone",
+  "level": 3
+ },
+ {
+  "fa": "ماشین",
+  "tr": "māshin",
+  "en": "car",
+  "level": 3
+ },
+ {
+  "fa": "دوچرخه",
+  "tr": "docharkhe",
+  "en": "bicycle",
+  "level": 3
+ },
+ {
+  "fa": "قطار",
+  "tr": "ghatār",
+  "en": "train",
+  "level": 3
+ },
+ {
+  "fa": "هواپیما",
+  "tr": "havāpeymā",
+  "en": "airplane",
+  "level": 3
+ },
+ {
+  "fa": "کشتی",
+  "tr": "keshti",
+  "en": "ship",
+  "level": 3
+ },
+ {
+  "fa": "خیابان",
+  "tr": "khiyābān",
+  "en": "street",
+  "level": 3
+ },
+ {
+  "fa": "پل",
+  "tr": "pol",
+  "en": "bridge",
+  "level": 3
+ },
+ {
+  "fa": "بازار",
+  "tr": "bāzār",
+  "en": "market",
+  "level": 3
+ },
+ {
+  "fa": "مغازه",
+  "tr": "maghāze",
+  "en": "shop",
+  "level": 3
+ },
+ {
+  "fa": "بیمارستان",
+  "tr": "bimārestān",
+  "en": "hospital",
+  "level": 3
+ },
+ {
+  "fa": "پزشک",
+  "tr": "pezeshk",
+  "en": "doctor",
+  "level": 3
+ },
+ {
+  "fa": "معلم",
+  "tr": "mo'allem",
+  "en": "teacher",
+  "level": 3
+ },
+ {
+  "fa": "دانشجو",
+  "tr": "dāneshju",
+  "en": "student",
+  "level": 3
+ },
+ {
+  "fa": "پول",
+  "tr": "pul",
+  "en": "money",
+  "level": 3
+ },
+ {
+  "fa": "کار",
+  "tr": "kār",
+  "en": "work",
+  "level": 3
+ },
+ {
+  "fa": "بازی",
+  "tr": "bāzi",
+  "en": "game",
+  "level": 3
+ },
+ {
+  "fa": "موسیقی",
+  "tr": "musighi",
+  "en": "music",
+  "level": 3
+ },
+ {
+  "fa": "عکس",
+  "tr": "aks",
+  "en": "photo",
+  "level": 3
+ },
+ {
+  "fa": "نام",
+  "tr": "nām",
+  "en": "name",
+  "level": 3
+ },
+ {
+  "fa": "زبان",
+  "tr": "zabān",
+  "en": "language",
+  "level": 3
+ },
+ {
+  "fa": "وقت",
+  "tr": "vaght",
+  "en": "time",
+  "level": 3
+ },
+ {
+  "fa": "صورت",
+  "tr": "surat",
+  "en": "face",
+  "level": 3
+ },
+ {
+  "fa": "مو",
+  "tr": "mu",
+  "en": "hair",
+  "level": 3
+ },
+ {
+  "fa": "گوش",
+  "tr": "gush",
+  "en": "ear",
+  "level": 3
+ },
+ {
+  "fa": "بینی",
+  "tr": "bini",
+  "en": "nose",
+  "level": 3
+ },
+ {
+  "fa": "دندان",
+  "tr": "dandān",
+  "en": "tooth",
+  "level": 3
+ },
+ {
+  "fa": "زانو",
+  "tr": "zānu",
+  "en": "knee",
+  "level": 3
+ },
+ {
+  "fa": "شاد",
+  "tr": "shād",
+  "en": "happy",
+  "level": 3
+ },
+ {
+  "fa": "غمگین",
+  "tr": "ghamgin",
+  "en": "sad",
+  "level": 3
+ }
+]
