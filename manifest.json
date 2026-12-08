@@ -1,1 +1,17 @@
-{"name":"Farsi Words","short_name":"Farsi","start_url":"./index.html","display":"standalone","background_color":"#faf7f2","theme_color":"#c2410c","icons":[]}
+{
+2
+  "name": "Farsi Words",
+3
+  "short_name": "Farsi",
+4
+  "start_url": "./index.html",
+5
+  "display": "standalone",
+6
+  "background_color": "#faf7f2",
+7
+  "theme_color": "#c2410c",
+8
+  "icons": []
+9
+}
